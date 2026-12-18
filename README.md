@@ -1,5 +1,7 @@
 # Yazılımcı Kaynak Rehberi
 
+> 🎥 **Video:** [Cloudflare Nedir, Nasıl Kullanılır? Başlangıç Rehberi](https://youtu.be/3obHnu-AiNw)
+
 Cloudflare Workers başlangıç videosu için hazırlanmış küçük bir demo. Tek bir Worker hem arayüzü hem de kaynak listesini sunar; framework, derleme adımı, veritabanı veya harici API yoktur.
 
 ## Uç noktalar
